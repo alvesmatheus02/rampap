@@ -66,7 +66,7 @@ public class acaoMarcaNotaTransito implements AcaoRotinaJava {
             ErroUtils.disparaErro("Local vinculado ao parâmetro BHZ - Cód. Local Em Transito não esta ativo ou não é analítico, favor revisar local.");
         }
 
-        if (cabVO.asBigDecimalOrZero("AD_BHZNUNOTAESTTRANS").compareTo(BigDecimal.ZERO) == 0) {
+        if (cabVO.asBigDecimalOrZero("AD_BHZNUNOTAESTTRANS").compareTo(BigDecimal.ZERO) > 0) {
             ErroUtils.disparaErro("Nota de compra já foi marcada como em trânsito. Favor revisar o lançamento.");
         }
 
